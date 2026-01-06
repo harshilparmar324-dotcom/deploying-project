@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+{%if data%}
+<table class="table table-bordered">
+    <thead class="thead-dark">
+    <th>Id</th>
+    <th>Name</th>
+    <th>Language</th>
+    <th>Screens</th>
+    <th>Director</th>
+    <th>Price</th>
+    <th>Time</th>
+    </thead>
+    {% for mov in data %}
+    <tr>
+        <td>{{mov.id}}</td>
+        <td>{{mov.name}}</td>
+        <td>{{mov.language}}</td>
+        <td>{{mov.screens}}</td>
+        <td>{{mov.director}}</td>
+        <td>{{mov.price}}</td>
+        <td>{{mov.time}}</td>
+    </tr>
+    {%endfor%}
+</table>
+{%endif%}
+
+</body>
+</html>
